@@ -49,7 +49,7 @@ bash install-ralph-loop-home.sh
 
 3. Restart Codex desktop.
 
-4. Open **Plugins** in Codex and install or refresh `Ralph Loop`.
+4. Open **Plugins** in Codex, choose your personal/local plugin marketplace, search for `Ralph Loop`, and then install or refresh it.
 
 5. Open a fresh thread in the workspace where you want the loop to run.
 
@@ -127,7 +127,7 @@ bash install-ralph-loop-home.sh
 Then:
 1. restart Codex desktop
 2. open **Plugins**
-3. refresh or reinstall `Ralph Loop`
+3. choose your personal/local plugin marketplace, search for `Ralph Loop`, and refresh or reinstall it
 
 Codex runs installed plugin copies, not your cloned source directory directly.
 
@@ -185,4 +185,3 @@ python3 -m unittest discover -s tests -t . -v
 - [Install Guide](docs/INSTALL.md)
 - [Codex Parity Matrix](docs/CODEX_PARITY.md)
 - [Ralph Anatomy](docs/RALPH_ANATOMY.md)
-
