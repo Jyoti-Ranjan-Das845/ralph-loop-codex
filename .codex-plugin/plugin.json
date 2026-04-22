@@ -1,0 +1,18 @@
+{
+  "name": "ralph-loop",
+  "version": "0.2.0",
+  "description": "Codex desktop plugin wrapper for a Ralph-style continuation loop powered by the installed plugin runtime and a global Stop hook.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Ralph Loop",
+    "shortDescription": "Run a Ralph-style continuation loop in Codex desktop.",
+    "longDescription": "Ralph Loop uses the installed plugin runtime plus a global Stop hook so Codex can keep iterating on the same task until the completion promise becomes true, the iteration limit is reached, or you cancel the loop.",
+    "developerName": "Jyoti Ranjan Das",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Use the bundled $start-ralph-loop skill to start Ralph Loop for the current task in this workspace. If the plugin or skill is unavailable in this session, stop and report that directly instead of falling back to manual execution.",
+      "Explain how to use Ralph Loop here. If the plugin or skill is unavailable in this session, stop and report that directly instead of falling back to manual execution."
+    ],
+    "brandColor": "#0F172A"
+  }
+}

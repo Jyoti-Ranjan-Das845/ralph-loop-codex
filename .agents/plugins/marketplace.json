@@ -1,0 +1,20 @@
+{
+  "name": "ralph-loop-codex-local",
+  "interface": {
+    "displayName": "Ralph Loop Codex Local"
+  },
+  "plugins": [
+    {
+      "name": "ralph-loop",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
